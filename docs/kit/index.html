@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Join the free course — Studio of One</title>
+<style>body{font:18px/1.5 system-ui;color:#f7f4ed;background:#131512;padding:10vh 8vw}a{color:#ff945d}</style>
+</head>
+<body>
+<h1>Studio of One</h1>
+<p>Five free filmmaking lessons from Chase Premone.</p>
+<a id="signup" href="https://chase-premone.kit.com/d6f7ff77f7">Continue to the Kit signup page →</a>
+<script>
+const link = document.getElementById('signup');
+const destination = new URL(link.href);
+const params = new URLSearchParams(location.search);
+const placement = params.get('ref');
+if (['hero','header','lessons','closing'].includes(placement)) {
+  destination.searchParams.set('utm_source', 'joinstudioofone.com');
+  destination.searchParams.set('utm_medium', 'website');
+  destination.searchParams.set('utm_campaign', 'starter_kit');
+  destination.searchParams.set('utm_content', placement);
+}
+for (const [key,value] of params) {
+  if (/^utm_(source|medium|campaign|content|term)$/.test(key)) destination.searchParams.set(key,value.slice(0,160));
+}
+link.href = destination.href;
+location.replace(link.href);
+</script>
+</body></html>

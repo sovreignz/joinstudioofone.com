@@ -1,24 +1,153 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Studio of One</title>
-<meta name="description" content="Learn how to direct AI, shoot on location and turn your footage into a finished film. A filmmaking project by Chase Premone.">
-<link rel="canonical" href="https://joinstudioofone.com/">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#181916;color:#f5f3eb;font-family:Helvetica Neue,Helvetica,Arial,sans-serif}
-main{width:min(86%,1080px);min-height:100svh;margin:auto;display:flex;flex-direction:column;justify-content:center;padding:8vh 0}
-header{display:flex;align-items:center;gap:22px;font:12px/1.5 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase}
-img{border-radius:50%}h1{font-size:clamp(62px,11.6vw,146px);letter-spacing:-.058em;line-height:.94;margin:.42em 0 .26em -.045em;text-wrap:balance}
-b{color:#ff6429}p{font-size:clamp(19px,2.2vw,28px);line-height:1.36;text-wrap:balance;max-width:48ch;letter-spacing:-.02em;margin:0 0 2.1em}
-nav{border-top:1px solid}a{display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:inherit;border-bottom:1px solid #8888;padding:17px 0;font-size:18px;font-weight:500}
-span{font-size:22px}a:hover span,a:focus-visible span{color:#f65c21;transform:translate(2px,-2px)}@media(max-width:600px){h1{font-size:17vw}main{padding:38px 0}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Studio of One by Chase Premone — Free filmmaking lessons</title>
+  <meta name="description" content="Turn three clips on your phone into a 12-second scene. Try two cuts of Chase Premone’s Singapore footage and get five free filmmaking lessons over ten days.">
+  <link rel="canonical" href="https://joinstudioofone.com/">
+  <meta name="theme-color" content="#111612">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://joinstudioofone.com/">
+  <meta property="og:title" content="Studio of One by Chase Premone">
+  <meta property="og:description" content="Make the film you thought you needed a crew for. Five free lessons in ten days.">
+  <meta property="og:image" content="https://joinstudioofone.com/assets/studio-of-one.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Studio of One. A filmmaker in an orange jacket looks across misty peaks.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/aperture.svg">
+  <link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/studio.css">
+  <script src="/studio.js" defer></script>
 </head>
-<body><main>
-<header><svg width="94" height="72" viewBox="0 0 94 72" aria-hidden="true"><path d="M22 4H4v18m68-18h18v18M4 50v18h18m50 0h18V50" stroke="currentColor" stroke-width="3" fill="none"/><circle cx="47" cy="36" r="10" fill="#ff6429"/></svg>Independent filmmaking</header>
-<h1>Studio of One<b>.</b></h1>
-<p>Learn how to direct AI, shoot on location and turn your footage into a finished film. A filmmaking project by Chase Premone.</p>
-<nav aria-label="Explore"><a href="https://www.youtube.com/@chasepremone">Watch Chase on YouTube<span aria-hidden="true">↗</span></a><a href="https://chasepremone.com/">About Chase Premone<span aria-hidden="true">↗</span></a></nav>
-</main></body></html>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="go" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M6 3v18l15-9z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="frame" viewBox="0 0 24 24"><path d="M2 8V3h5m10 0h5v5M2 16v5h5m10 0h5v-5"/><circle cx="12" cy="12" r="3"/></symbol>
+</svg>
+<a class="skip" href="#edit">Skip to the exercise</a>
+<header id="top">
+  <picture class="backdrop">
+    <source media="(max-width: 700px)" srcset="/assets/ridge-small.webp">
+    <img src="/assets/ridgeline.webp" alt="" fetchpriority="high" width="1860" height="846">
+  </picture>
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Studio of One home"><img width="38" height="38" src="/assets/aperture.svg" alt=""><span>Studio <i>of</i> One</span></a>
+    <div class="links" id="links"><a href="#edit">Try the edit</a><a href="#lessons">Lessons</a><a href="#chase">About Chase</a><a href="#faq">FAQ</a></div>
+    <a class="nav-cta" href="/kit/?ref=header">Start for free <svg aria-hidden="true"><use href="#go"/></svg></a>
+    <button class="menu" type="button" aria-label="Open menu" aria-controls="links" aria-expanded="false"><span></span><span></span></button>
+  </nav>
+  <div class="hero wrap">
+    <div class="label">Filmmaking with Chase Premone</div>
+    <h1>Make the film you<br> thought you needed<br> <em>a crew for<span>.</span></em></h1>
+    <p>Turn three clips on your phone into a scene worth watching. I’ll show you how to direct AI and edit your own footage in five free lessons.</p>
+    <div class="actions">
+      <a class="cta" href="/kit/?ref=hero">Get the free lessons <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="watch" href="#cuts"><span><svg aria-hidden="true"><use href="#play"/></svg></span>Try the edit <small>0:12</small></a>
+    </div>
+  </div>
+  <div class="base wrap">
+    <a class="down" href="#edit" aria-label="Scroll to the editing exercise"><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <button id="reveal" aria-label="Behind the image" type="button" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#frame"/></svg> Behind the image</button>
+  </div>
+</header>
+<main>
+  <section class="wrap module demo" id="edit">
+    <div class="intro">
+      <div class="label">Lesson 01 &nbsp; / &nbsp; Try it here</div>
+      <h2>Three shots.<br>Two <em>stories.</em></h2>
+      <p>I took a longer connection in Singapore to see a waterfall inside the airport. Should I show you the waterfall first or make you wait for it?</p>
+      <p>Play both cuts. Same shots, same score. Only the order changes.</p>
+      <div id="cuts" class="options" role="group" aria-label="Choose the order of shots">
+        <button type="button" data-cut="a" aria-pressed="true"><b>A</b> Save the reveal <svg aria-hidden="true"><use href="#play"/></svg></button>
+        <button type="button" data-cut="b" aria-pressed="false"><b>B</b> Open on the waterfall <svg aria-hidden="true"><use href="#play"/></svg></button>
+      </div>
+      <noscript><a href="/assets/cut-b.mp4">Watch cut B</a></noscript>
+    </div>
+    <div class="experiment">
+      <div class="deck">
+        <div class="deck-title"><span>Singapore &nbsp; / &nbsp; Changi Airport</span><span id="cut-id">Cut A</span></div>
+        <video controls playsinline preload="none" width="1280" height="720" poster="/assets/poster-a.webp" src="/assets/cut-a.mp4" aria-label="Cut A. A plane at the gate, a rush through the terminal, then the waterfall. Instrumental music."></video>
+        <div class="track">
+          <div class="ruler" aria-hidden="true"><span>00:00</span><span>00:04</span><span>00:08</span><span>00:12</span></div>
+          <div class="strip"><button data-shot="gate" type="button">Gate</button><button data-shot="rush" type="button">Walkway</button><button data-shot="jewel" type="button">Waterfall</button></div>
+          <span id="cursor" aria-hidden="true"></span>
+        </div>
+      </div>
+      <p class="caption" aria-live="polite" id="take"><strong>Cut A</strong> &nbsp; Will we get there in time? The last shot is the reward.</p>
+      <button id="again" type="button" hidden>Now watch cut B →</button>
+    </div>
+  </section>
+
+  <section id="lessons" class="dark">
+    <div class="wrap module syllabus">
+      <div>
+        <div class="label">Studio of One &nbsp; / &nbsp; Starter kit</div>
+        <h2>Five lessons.<br><em>Ten days.</em></h2>
+        <p>Bring three clips and an editor you already use. Each email gives you one decision to make in your own film.</p>
+        <a class="cta" href="/kit/?ref=lessons">Send me lesson one <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="rows">
+        <details open name="course"><summary><small>01</small>Three shots, one scene</summary><p>Give each shot four seconds. Make two openings, then export the one that makes you want to see the next shot. I’ll share the prompt I use to compare them.</p></details>
+        <details name="course"><summary><small>02</small>Which city should disappear?</summary><p>Take a cluttered map of a flight path. Tell an AI assistant exactly which labels to hide, when to reveal Singapore and which parts of the camera move to keep.</p></details>
+        <details name="course"><summary><small>03</small>Let your ears get there first</summary><p>Bring in the sound of a rolling suitcase half a second before you cut to the terminal. Learn how this tiny audio change, called a J-cut, can pull two shots together.</p></details>
+        <details name="course"><summary><small>04</small>Where did your last video stall?</summary><p>Try two ways through a stuck edit. Use the footage you have, then add one graphic. Keep it only if it answers a question the footage leaves open.</p></details>
+        <details name="course"><summary><small>05</small>What to save after a shot works</summary><p>Save the finished shot, the editable source and three notes about your decisions. Give your next film a head start.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="chase" class="wrap module bio">
+    <figure><img src="/assets/chase-premone.webp" alt="Chase Premone filming on a forest trail in Chiang Mai" width="1088" height="1020" loading="lazy">
+      <figcaption>Chiang Mai, Thailand</figcaption></figure>
+    <div>
+      <div class="label">Behind Studio of One</div>
+      <h2>I’m Chase<br><em>Premone.</em></h2>
+      <p>I make <a href="https://kxros.io/realitycheck3/#films">Reality Check</a>, a documentary series about how the world works. Sometimes that means following a shipping lane across an ocean. Sometimes it means standing under an airport waterfall, trying to work out why it’s off-center.</p>
+      <p>Back at my desk, I’m the editor, too. Studio of One is where I show you the decisions that get a film finished, from the first shot I keep to the last graphic I cut.</p>
+      <a class="line-link" href="https://www.youtube.com/watch?v=wlUyZf-wCWQ">Watch the waterfall story <svg aria-hidden="true"><use href="#go"/></svg></a>
+    </div>
+  </section>
+
+  <section id="faq" class="module wrap">
+    <div><div class="label">Before you start</div><h2>Questions<em>?</em></h2></div>
+    <div class="rows">
+      <details><summary>What do I need to start?</summary><p>A phone with three clips and an editing app that can trim, reorder and export them. Later we’ll separate sound from picture. You can use a desktop editor if you prefer.</p></details>
+      <details><summary>Do I need a paid AI tool?</summary><p>No. The prompts work with text descriptions of your footage. You can keep the original clips on your device, or do the exercises without an AI assistant.</p></details>
+      <details><summary>Is this for beginners?</summary><p>Yes. If you can trim a clip, you can try the first lesson. If you already edit, use the exercises to test a different opening or get past a difficult cut.</p></details>
+      <details><summary>What happens when I sign up?</summary><p>You’ll enter your email on Chase’s Kit page. The free series includes five emails over ten days, followed by filmmaking notes and occasional offers. You can unsubscribe from any email. No card needed.</p></details>
+    </div>
+  </section>
+  <section class="closing dark">
+    <div class="wrap">
+      <div class="label">Free email course</div>
+      <h2>Open your camera roll.<br>Find <em>three clips.</em></h2>
+      <a class="cta" href="/kit/?ref=closing">Start for free <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <p>Five lessons in ten days, then notes from the studio.<br>Unsubscribe anytime.</p>
+    </div>
+  </section>
+</main>
+<footer class="dark"><div class="wrap">
+  <a class="brand" href="#top"><img width="34" height="34" src="/assets/aperture.svg" alt=""><span>Studio <i>of</i> One</span></a>
+  <a href="https://chasepremone.com/">Chase Premone</a>
+  <a href="https://www.youtube.com/@chasepremone">YouTube</a>
+  <a href="https://chasepremone.substack.com/">Field notes</a>
+  <a href="https://kit.com/privacy">Kit privacy</a>
+</div></footer>
+
+<dialog aria-labelledby="brief-title">
+  <form method="dialog"><button aria-label="Close image notes" type="submit">×</button></form>
+  <img src="/assets/ridgeline.webp" loading="lazy" alt="Illustration of a lone filmmaker in an orange shell photographing a misty mountain valley">
+  <div class="note">
+    <div class="label">Art direction &nbsp; / &nbsp; AI cover image</div>
+    <h2 id="brief-title">Leave room for the title.</h2>
+    <p>The opening image was made with AI. The Singapore footage below it is real. Notice how the dark slope gives the headline a place to sit, while the orange jacket draws your eye across the frame.</p>
+    <blockquote id="prompt">Frame a lone filmmaker from behind on the right third of a wide landscape. Give them a bright orange jacket against cool, misty ridges. Keep the left half in deep shadow for a title. Light the valley from the upper right. Leave all lettering out.</blockquote>
+    <button type="button" class="line-link" id="copy">Copy the sample prompt</button>
+  </div>
+</dialog>
+</body>
+</html>
