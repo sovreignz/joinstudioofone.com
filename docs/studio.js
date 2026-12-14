@@ -82,7 +82,7 @@ document.addEventListener('visibilitychange', () => { if (document.hidden) video
 const dialog = $('dialog');
 $('#reveal').onclick = () => {
   video.pause();
-  $('#copy').textContent = 'Copy the sample prompt';
+  $('#copy').textContent = 'Copy the shot-planning prompt';
   dialog.showModal();
 };
 dialog.onclick = e => { if(e.target === dialog) dialog.close(); };
