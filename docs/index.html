@@ -1,171 +1,28 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Studio of One | AI for independent creators, with Chase Premone</title>
-  <meta name="description" content="Learn to use AI to research, plan, edit and publish your next film. Try a free creator brief, read Chase’s field notes and explore the production tools.">
-  <link rel="canonical" href="https://joinstudioofone.com/">
-  <meta name="theme-color" content="#111612">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://joinstudioofone.com/">
-  <meta property="og:title" content="Studio of One by Chase Premone">
-  <meta property="og:description" content="From a question worth filming to the cut you publish. Build your free AI brief with Studio of One.">
-  <meta property="og:image" content="https://joinstudioofone.com/assets/studio-of-one.jpg?v=3">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Studio of One by Chase Premone. Waves break around rocky islands off a green coastline.">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="/assets/aperture.svg">
-  <link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/studio.css?v=18">
-  <script src="/studio.js?v=18" defer></script>
-</head>
-<body>
-<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
-  <symbol id="go" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
-  <symbol id="play" viewBox="0 0 24 24"><path d="M6 3v18l15-9z" fill="currentColor" stroke="none"/></symbol>
-  <symbol id="frame" viewBox="0 0 24 24"><path d="M2 8V3h5m10 0h5v5M2 16v5h5m10 0h5v-5"/><circle cx="12" cy="12" r="3"/></symbol>
-</svg>
-<a class="skip" href="#brief">Skip to the brief</a>
-<header id="top">
-  <picture class="backdrop">
-    <source media="(max-width: 700px)" srcset="/assets/coast-mobile.webp">
-    <img src="/assets/coast.webp" alt="" fetchpriority="high" width="2200" height="1466">
-  </picture>
-  <nav class="wrap" aria-label="Main">
-    <a class="brand" href="#top" aria-label="Studio of One home"><img width="38" height="38" src="/assets/aperture.svg" alt=""><span>Studio <i>of</i> One</span></a>
-    <div class="links" id="links"><a href="#ideas">The idea</a><a href="#brief">Free tool</a><a href="#library">Products</a><a href="#lessons">Lessons</a></div>
-    <a class="nav-cta" href="/kit/?ref=header">Start for free <svg aria-hidden="true"><use href="#go"/></svg></a>
-    <button class="menu" type="button" aria-label="Open menu" aria-controls="links" aria-expanded="false"><span></span><span></span></button>
-  </nav>
-  <div class="hero wrap">
-    <a class="byline" href="#chase"><img src="/assets/chase-orange.webp" width="36" height="36" alt="">Solo filmmaking with Chase Premone</a>
-    <h1>One person.<br><em>A whole studio.</em></h1>
-    <p>Learn to scrape sources with AI, find an idea worth filming, plan the shoot and edit. Publish your film, then use the audience response to make the next one better.</p>
-    <div class="actions">
-      <a class="cta" href="#brief">Build a free brief <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      <a class="watch" href="#library">Explore the tools ↓</a>
-    </div>
-  </div>
-  <div class="base wrap">
-    <a class="down" href="#brief" aria-label="Build a brief"><svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    <button id="reveal" aria-label="Behind the image" type="button" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#frame"/></svg> Behind the image</button>
-  </div>
-</header>
-<main>
-  <section id="ideas" class="wrap module">
-    <div><div class="label">Field note 01 &nbsp; / &nbsp; Chase Premone</div><h2>What’s left<br>for <em>you?</em></h2></div>
-    <div class="essay"><p>Say you’re at a concert. You pull out your phone when the lights go down. So does everybody else.</p>
-    <p>Now turn around. There’s a guy by the exit checking his watch. The last train leaves in twenty minutes and the band hasn’t played the song he came for.</p>
-    <p>That’s a film I’d watch.</p>
-    <details><summary>Read the rest</summary>
-    <p>Here’s where I’d use AI. I’d give it the venue calendar, public transit schedules and a few weeks of show reports. I’d ask it to pull the times into a table and flag nights when someone might have to choose between the encore and the ride home.</p>
-    <p>There’s a trap in that table. A ticket tells you when the doors open. A set list tells you which song came last. Neither tells you when the guy got to the station. For that, I’d have to go with him.</p>
-    <p>I think the biggest change for independent creators is how many ideas we can afford to investigate before we pick up a camera. You can test a hunch before you book a flight. You can also spend an afternoon making fifty versions of a video you never needed to make.</p>
-    <p>So before you open another chat, finish this sentence. “I’d change my mind about this story if I saw ____.” Then ask AI to help you find it.</p>
-    <p>Maybe there’s a midnight bus. I’d like to know who’s on it.</p>
-    </details></div>
-  </section>
-  <section id="brief" class="dark"><div class="wrap module">
-   <div><div class="label">Free tool &nbsp; / &nbsp; Creator Brief</div><h2>What are you<br><em>curious about?</em></h2>
-   <p>Try the concert example or bring your own question. Choose where you’re stuck and copy the brief into the AI assistant you use.</p>
-   <p class="caption">This page builds prompts locally. It doesn’t fetch links, send your notes to AI or save them after you leave. Review anything private before you paste.</p></div>
-   <div class="desk">
-   <label>Story question<input id="question" maxlength="400" value="Can you stay for the encore and still catch the last train?"></label>
-   <label>Sources, footage or results<textarea rows="3" id="evidence" maxlength="20000" placeholder="Paste your material here">Example only. Doors at 7 pm. Last train at 11:45 pm. The walk takes 12 minutes. Show end time unknown.</textarea></label>
-   <div class="step" role="group" aria-label="Stage"></div>
-   <div class="sheet"><b id="stepTitle"></b><pre id="promptOut"></pre></div>
-   <div class="bar"><button class="cta" id="copyBrief">Copy brief</button><button id="saveBrief">Save all six ↓</button><button id="clearBrief">Clear</button></div>
-   <div id="status" aria-live="polite"></div></div></div>
-  </section>
-  <section class="wrap library" id="library">
-   <div class="label">Studio of One &nbsp; / &nbsp; Digital products</div>
-   <h2>Where does your<br>film <em>get stuck?</em></h2>
-   <p class="introtext">Preview the first three releases. Planned one-time prices in USD. Sales haven’t opened yet.</p>
-   <div class="shelf">
-<article id="research-desk"><a href="#research-desk" aria-label="Explore The Research Desk"><img src="/assets/research-desk.webp" alt="The Research Desk cover" width="880" height="1100" loading="lazy"></a>
-   <div class="price"><small>Research + ideas</small><strong>$49</strong></div>
-   <h3>The Research Desk</h3><p>You’ve got 30 tabs open and a hunch. Scrape the useful parts of saved pages, trace a claim back to its source and decide what to go film.</p>
-   <details><summary>Inside the download</summary><p>A local browser tool extracts text from saved HTML or text files. Keep a source register, compare three angles and export a research brief. Includes a worked example and AI prompts for checking gaps.</p><p>Start here if you spend more time collecting links than choosing a story. Bring your own AI assistant.</p></details>
-   <a class="line-link" href="/kit/?ref=guide&amp;utm_content=research-desk">Get free lessons &amp; news ↗</a></article><article id="beyond"><a href="#beyond" aria-label="Explore Beyond the Prompt"><img src="/assets/beyond.webp" alt="Beyond the Prompt cover" width="880" height="1100" loading="lazy"></a>
-   <div class="price"><small>Visual production</small><strong>$149</strong></div>
-   <h3>Beyond the Prompt</h3><p>You need a shot you can’t get on location. Learn to direct AI to build an editable scene, then put the camera where you want it.</p>
-   <details><summary>Inside the download</summary><p>A 95-page field guide with an offline reader, 36 visual recipes, 17 prompts and three starter projects. Study a Blender set, change a graphic and assemble a captioned edit.</p><p>For desktop creators comfortable working with project files. Some examples require Blender, Python or FFmpeg. Software and AI access are separate.</p></details>
-   <a class="line-link" href="/kit/?ref=guide&amp;utm_content=beyond">Get free lessons &amp; news ↗</a></article><article id="collection"><a href="#collection" aria-label="Explore The Studio Collection"><img src="/assets/collection.webp" alt="The Studio Collection cover" width="880" height="1100" loading="lazy"></a>
-   <div class="price"><small>Full workflow</small><strong>$299</strong></div>
-   <h3>The Studio Collection</h3><p>What happens between picking the story and posting it? Plan the shoot, build a timed cut on paper and use the first audience response to decide what to try next.</p>
-   <details><summary>Inside the download</summary><p>Both products plus a production workspace with a shot planner, timed edit list, title and thumbnail briefs, publishing checklist and audience review. Save each project locally and reopen it for the next episode.</p><p>For creators running the whole production. Use your own editor and AI assistant. You control the final cut and post it yourself.</p></details>
-   <a class="line-link" href="/kit/?ref=guide&amp;utm_content=collection">Get free lessons &amp; news ↗</a></article>
-   </div><p class="fine">Cover illustrations made with AI. The Collection includes both individual downloads. The free series includes five emails in ten days, then studio notes and occasional offers. Unsubscribe anytime.</p>
-  </section>
-  <section id="lessons" class="dark">
-    <div class="wrap module syllabus">
-      <div>
-        <div class="label">Studio of One &nbsp; / &nbsp; Starter kit</div>
-        <h2>Five lessons.<br><em>Ten days.</em></h2>
-        <p>Bring three clips and an editor you already use. Each email gives you one decision to make in your own film.</p>
-        <a class="cta" href="/kit/?ref=lessons">Send me lesson one <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
-      <div class="rows">
-        <details open name="course"><summary><small>01</small>Three shots, one scene</summary><p>Give each shot four seconds. Make two openings, then export the one that makes you want to see the next shot. I’ll share the prompt I use to compare them.</p></details>
-        <details name="course"><summary><small>02</small>Which city should disappear?</summary><p>Take a cluttered map of a flight path. Tell an AI assistant exactly which labels to hide, when to reveal the destination and which parts of the camera move to keep.</p></details>
-        <details name="course"><summary><small>03</small>Let your ears get there first</summary><p>Bring in the sound of a rolling suitcase half a second before you cut to the terminal. Learn how this tiny audio change, called a J-cut, can pull two shots together.</p></details>
-        <details name="course"><summary><small>04</small>Where did your last video stall?</summary><p>Try two ways through a stuck edit. Use the footage you have, then add one graphic. Keep it only if it answers a question the footage leaves open.</p></details>
-        <details name="course"><summary><small>05</small>What to save after a shot works</summary><p>Save the finished shot, the editable source and three notes about your decisions. Give your next film a head start.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <section id="chase" class="wrap module bio">
-    <figure><img src="/assets/chase-orange.webp" alt="Chase Premone wearing a green cap against an orange background" width="1080" height="1080" loading="lazy">
-      <figcaption>Chase Premone</figcaption></figure>
-    <div>
-      <div class="label">Behind Studio of One</div>
-      <h2>I’m Chase<br><em>Premone.</em></h2>
-      <p>I make <a href="https://kxros.io/realitycheck3/#films">Reality Check</a>, a documentary series about how the world works.</p>
-      <p>Back at my desk, I’m the editor, too. Studio of One is where I show you the decisions that get a film finished, from the first shot I keep to the last graphic I cut.</p>
-      <a class="line-link" href="https://www.youtube.com/watch?v=wlUyZf-wCWQ">Watch a film <svg aria-hidden="true"><use href="#go"/></svg></a>
-    </div>
-  </section>
-
-  <section id="faq" class="module wrap">
-    <div><div class="label">Before you start</div><h2>Questions<em>?</em></h2></div>
-    <div class="rows">
-      <details><summary>What do I need for the free lessons?</summary><p>A phone with three clips and an editing app that can trim, reorder and export them. Later we’ll separate sound from picture. You can use a desktop editor if you prefer.</p></details>
-      <details><summary>Do I need a paid AI tool?</summary><p>No. Creator Brief works with any assistant that accepts text. You can keep the original clips on your device, or do the lessons without an AI assistant.</p></details>
-      <details><summary>Is this for beginners?</summary><p>Yes. If you can trim a clip, you can try the first lesson. If you already edit, use the lessons to test a different opening or get past a difficult cut.</p></details>
-      <details><summary>What happens when I sign up?</summary><p>You’ll enter your email on Chase’s Kit page. The free series includes five emails over ten days, followed by filmmaking notes and occasional offers. You can unsubscribe from any email. No card needed.</p></details>
-    </div>
-  </section>
-  <section class="closing dark">
-    <div class="wrap">
-      <div class="label">Free email course</div>
-      <h2>Open your camera roll.<br>Find <em>three clips.</em></h2>
-      <a class="cta" href="/kit/?ref=closing">Start for free <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      <p>Five lessons in ten days, then notes from the studio.<br>Unsubscribe anytime.</p>
-    </div>
-  </section>
-</main>
-<footer class="dark"><div class="wrap">
-  <a class="brand" href="#top"><img width="34" height="34" src="/assets/aperture.svg" alt=""><span>Studio <i>of</i> One</span></a>
-  <a href="https://chasepremone.com/">Chase Premone</a>
-  <a href="https://www.youtube.com/@chasepremone">YouTube</a>
-  <a href="https://chasepremone.substack.com/">Field notes</a>
-  <a href="https://kit.com/privacy">Kit privacy</a>
-</div></footer>
-
-<dialog aria-labelledby="brief-title">
-  <form method="dialog"><button aria-label="Close image notes" type="submit">×</button></form>
-  <img src="/assets/coast.webp" loading="lazy" alt="Aerial photograph of turquoise water and white surf winding between steep coastal cliffs">
-  <div class="note">
-    <div class="label">Field notes &nbsp; / &nbsp; Aerial photography</div>
-    <h2 id="brief-title">Follow the white water.</h2>
-    <p>Look at the white surf at the bottom of the frame. Follow it between the rocks and you’ll end up at the horizon. That path gives a still photograph a sense of movement.</p>
-    <blockquote id="prompt">Study this photo and help me plan a three-shot scene. Where does your eye land first? What line leads you deeper into the frame? Suggest a wide shot, a detail and a final reveal using only what’s visible in the photo.</blockquote>
-    <button type="button" class="line-link" id="copy">Copy the shot-planning prompt</button>
-  </div>
-</dialog>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio of One | AI tools for independent creators</title>
+<meta name="description" content="Make videos on your own with AI. Download the free Creator Starter Kit and explore guides for YouTube titles, thumbnails, research and production.">
+<meta name="theme-color" content="#131312"><link rel="canonical" href="https://joinstudioofone.com/">
+<meta property="og:title" content="Studio of One"><meta property="og:description" content="AI tools and guides for independent creators. Start with a free download."><meta property="og:image" content="https://joinstudioofone.com/assets/studio.webp">
+<link rel="icon" href="/assets/aperture.svg"><link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/studio.css?v=19"><script defer src="/studio.js?v=19"></script></head>
+<body id="top"><header><img class="studio" src="/assets/studio.webp" fetchpriority="high" alt="AI-generated image of a quiet editing suite with a film timeline and a city street on the monitors.">
+<nav class="wrap"><a class="brand" href="#top"><img src="/assets/aperture.svg" alt="" width="34" height="34">Studio <i>of</i> One</a>
+<div id="links"><a href="#library">Products</a><a href="#why">Why Studio of One?</a><a href="/kit/?ref=header">Free lessons ↗</a></div>
+<button class="menu" aria-controls="links" aria-label="Open menu" aria-expanded="false">Menu</button></nav>
+<div class="hero wrap"><h1>One person.<br><em>A whole studio.</em></h1>
+<p>Learn how to use AI to research, plan, edit and publish videos on your own.</p>
+<div class="buttons"><a class="cta" download href="/starter-kit.zip">Get the free kit ↓</a><a href="#library">Browse products</a></div></div></header>
+<main><section class="wrap" id="library"><h2>Products</h2><p class="intro">The starter kit is free. Paid downloads are coming soon. Prices in USD.</p><div class="grid"><article id="starter"><img src="/assets/starter.webp" width="880" height="1100" alt="Creator Starter Kit cover"><div class="price"><h3>Creator Starter Kit</h3><b>Free</b></div><p>Take one video from a rough idea to a publishable cut. Get six AI prompts, a production checklist and an editable project brief.</p><details><summary>What’s inside</summary><p>Download the ZIP, open Start Here and use the prompts with your own AI assistant. No signup required.</p></details><a download href="/starter-kit.zip">Download free ↓</a></article>
+<article id="title-room"><img src="/assets/title-room.webp" width="880" height="1100" alt="Title Room cover"><div class="price"><h3>Title Room</h3><b>$39</b></div><p>Study 904 YouTube titles from 80 creators. Find the patterns that fit your video and give your AI assistant a recipe for writing your own.</p><details><summary>What’s inside</summary><p>Search by channel or topic, compare views to channel medians and try five title recipes. Includes a reusable AI skill and a guide to pairing titles with your opening shot. Public views are a snapshot, not a prediction.</p></details><a href="/kit/?ref=guide&amp;utm_content=title-room">Get release news ↗</a></article>
+<article id="thumbnail-room"><img src="/assets/thumbnail-room.webp" width="880" height="1100" alt="Thumbnail Room cover"><div class="price"><h3>Thumbnail Room</h3><b>$49</b></div><p>See how creators use scale, faces and contrast to make you stop scrolling. Use the reference files to compose a thumbnail for your own video.</p><details><summary>What’s inside</summary><p>A visual guide based on 100 thumbnails, with links to the videos, three original reference images, six editable layouts and a phone-size preview tool. Other creators’ artwork stays on YouTube.</p></details><a href="/kit/?ref=guide&amp;utm_content=thumbnail-room">Get release news ↗</a></article>
+<article id="research-desk"><img src="/assets/research-desk.webp" width="880" height="1100" alt="The Research Desk cover"><div class="price"><h3>The Research Desk</h3><b>$49</b></div><p>Turn a folder of saved web pages into a list of sources you can check. Compare three angles before you commit to a shoot.</p><details><summary>What’s inside</summary><p>Scrape text from local HTML, TXT, SRT and VTT files in your browser. Save your evidence and export a research brief for your AI assistant.</p></details><a href="/kit/?ref=guide&amp;utm_content=research-desk">Get release news ↗</a></article>
+<article id="beyond"><img src="/assets/beyond.webp" width="880" height="1100" alt="Beyond the Prompt cover"><div class="price"><h3>Beyond the Prompt</h3><b>$149</b></div><p>Build the shot you couldn’t film. Direct an AI assistant to create a 3D set, move the camera and make changes without starting over.</p><details><summary>What’s inside</summary><p>A 95-page guide, searchable reader, 36 visual recipes, 17 prompts and three starter projects. Some projects require Blender, Python or FFmpeg.</p></details><a href="/kit/?ref=guide&amp;utm_content=beyond">Get release news ↗</a></article>
+<article id="collection"><img src="/assets/collection.webp" width="880" height="1100" alt="The Studio Collection cover"><div class="price"><h3>The Studio Collection</h3><b>$299</b></div><p>Get all four products and Production Desk. Keep the research, shot list, timed edit and release plan for each video in one project.</p><details><summary>What’s inside</summary><p>Includes Title Room, Thumbnail Room, The Research Desk and Beyond the Prompt. Save projects locally and compare audience response after you publish. Bring your own AI assistant and editing software.</p></details><a href="/kit/?ref=guide&amp;utm_content=collection">Get release news ↗</a></article>
+</div></section>
+<section id="why"><div class="wrap split"><h2>Why <em>Studio <br>of One?</em></h2><div><p>How many times have you talked yourself out of a video because you’d need a researcher, an editor or someone who knows how to animate?</p>
+<p>Now you can give an AI assistant a folder of sources and ask where they disagree. You can sketch a shot, build it in Blender and move the camera yourself.</p>
+<p>I think more of the films we watch will come from people working this way. What makes me want to watch yours is the question you thought to ask and what you went out and found.</p>
+<p>That’s what I’m building Studio of One for.</p><a class="author" href="https://www.youtube.com/@chasepremone"><img src="/assets/chase-orange.webp" width="43" height="43" alt="">Chase Premone ↗</a></div></div></section>
+<section class="wrap end" id="lessons"><h2>Five free lessons.</h2><p>Start with three clips on your phone. Learn how to cut a scene, direct a graphic and use sound to lead into the next shot.</p><a class="cta" href="/kit/?ref=lessons">Send me the lessons ↗</a><p class="fine">Release news and lesson links both join the same list. Five emails over ten days, then studio updates and occasional offers. Unsubscribe anytime.</p></section></main>
+<footer class="wrap"><a href="#top">Studio of One ↑</a><a href="https://kit.com/privacy">Kit privacy</a></footer></body></html>
