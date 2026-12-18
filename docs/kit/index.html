@@ -16,7 +16,7 @@ const link = document.getElementById('signup');
 const destination = new URL(link.href);
 const params = new URLSearchParams(location.search);
 const placement = params.get('ref');
-if (['hero','header','lessons','closing'].includes(placement)) {
+if (['hero','header','lessons','closing','guide'].includes(placement)) {
   destination.searchParams.set('utm_source', 'joinstudioofone.com');
   destination.searchParams.set('utm_medium', 'website');
   destination.searchParams.set('utm_campaign', 'starter_kit');
