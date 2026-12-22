@@ -4,7 +4,12 @@ import {join} from 'node:path';
 import assert from 'node:assert/strict';
 const root = 'https://joinstudioofone.com/';
 const get = file => readFileSync('docs/' + file, 'utf8');
-const html = get('index.html'), kit = get('kit/index.html');
+const html = get('products/index.html'), kit = get('kit/index.html');
+const redirect = get('index.html');
+const challenge = 'https://chasepremone.com/challenge';
+assert(redirect.includes("new URL('" + challenge + "')"));
+assert(redirect.includes('content="0;url=' + challenge + '"'));
+assert(redirect.includes("new URL('/products/' + location.hash, location.origin)"));
 assert.equal(get('CNAME').trim(),new URL(root).hostname);
 assert.ok(existsSync('docs/.nojekyll'));
 const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);
@@ -18,7 +23,7 @@ for(const name of readdirSync('docs/assets')) assert(statSync(join('docs/assets'
 for(const cut of ['a','b']) assert(existsSync('docs/assets/cut-'+cut+'.mp4'));
 console.log('Domain, local assets, anchors and signup route checked.');
 if(process.argv.includes('--live')){
-  for(const path of ['','kit/','studio.js','studio.css','assets/studio-of-one.jpg']){
+  for(const path of ['','products/','kit/','starter-kit.zip','studio.js','studio.css','assets/studio-of-one.jpg']){
     const res=await fetch(root+path,{signal:AbortSignal.timeout(20000)});
     assert.equal(res.status,200,path);
     const file=readFileSync('docs/'+(path===''||path.endsWith('/') ? path+'index.html':path));
